@@ -1,0 +1,7 @@
+# Murzilka
+# Copyright (C) 2026 durysvit
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+from typing import Any
+
+DomainPayload = dict[str, Any]

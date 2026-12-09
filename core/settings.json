@@ -1,0 +1,9 @@
+{
+  "environment": "dev",
+  "api_base_url": "https://public-api.nazk.gov.ua",
+  "endpoint_path": "/v2/documents/list",
+  "timeout": 10.0,
+  "database_url": "postgresql+asyncpg://user:pass@localhost:5432/murzilka",
+  "logs_dir": "logs",
+  "logging_config_path": "config/logging.json"
+}
